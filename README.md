@@ -1,2 +1,7 @@
-# demo-cou-cou-cafe
-Demo web para Cou Cou Café — diseñada por eterlab.
+# Cou Cou Café
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
